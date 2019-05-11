@@ -10,7 +10,7 @@ The Streaming PC is running SteamVR + SUVA + OBS while the Gaming PC is running 
 Address of the Streaming PC SUVA is trying to connect to if the option **Start sending Eyetracking Data and Input** is chosen.
 
 ### Port
-The Port SUVA will receive Eyetracking data from or send to if either **Start sending Eyetracking Data and Input** or **Start Receiving Eyetracking Data** is chosen. It needs to be the same on both SUVA instance on the gaming/streaming PC for them to connect to each other.
+The Port SUVA will receive Eyetracking data from or send to if either **Start sending Eyetracking Data and Input** or **Start Receiving Eyetracking Data** is chosen. It needs to be the same on both SUVA instances on the gaming/streaming PC for them to connect to each other.
 
 ### 1st PC: Start Receiving Eyetracking Data (Streaming PC)
 Press this if your are starting SUVA on the streaming PC. This will turn SUVA into the Server/Host. Make sure to have SteamVR running before pressing it. 
