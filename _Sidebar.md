@@ -3,7 +3,7 @@
   - [Main Menu](https://github.com/Guribo/SUVA/wiki/Main-Menu)
     - [Avatar Menu](https://github.com/Guribo/SUVA/wiki/Avatar-Menu)
     - [Tracking Menu](https://github.com/Guribo/SUVA/wiki/Tracking-Menu)
-    - [Caliration Menu](https://github.com/Guribo/SUVA/wiki/Caliration-Menu)
+    - [Calibration Menu](https://github.com/Guribo/SUVA/wiki/Caliration-Menu)
     - [CameraMenu](https://github.com/Guribo/SUVA/wiki/Camera-Menu)
     - [Eye-Tracking Menu](https://github.com/Guribo/SUVA/wiki/Eye-Tracking-Menu)
     - [Lip Synchronisation Menu](https://github.com/Guribo/SUVA/wiki/Lip-Synchronisation-Menu)
