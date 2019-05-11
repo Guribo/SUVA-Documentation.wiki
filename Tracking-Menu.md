@@ -12,5 +12,7 @@ Select a tracking device for the avatar's right hand.
 
 ### Tobii Movement Speed
 If the head tracker is a Tobii Eyetracker this option determines how responsive the avatar is to head movements.
+Use it to make the head movement appear smooth.
 ### Tobii Rotation Speed
 If the head tracker is a Tobii Eyetracker this option determines how responsive the avatar is to head rotations.
+Use it to make the head rotation appear smooth.
