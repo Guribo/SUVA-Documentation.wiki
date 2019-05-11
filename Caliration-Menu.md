@@ -1,15 +1,15 @@
-# Select Bodypart
+### Select Bodypart
 
-# Reset Rotation
+### Reset Rotation
 
-# Reset Position
+### Reset Position
 
-# Coodinate System
+### Coodinate System
 
 ***
 
-### Calibration Controls
-# Move Bodypart
-# Rotate Bodypart
-# Lock Axis
-# Apply Change
+# Calibration Controls
+### Move Bodypart
+### Rotate Bodypart
+### Lock Axis
+### Apply Change
