@@ -1,4 +1,6 @@
 # Table of contents
+- [About](https://github.com/Guribo/SUVA/wiki/Description)
+- [Avatar Creation](https://github.com/Guribo/SUVA/wiki/Avatar-Creation)
 - [Start Menu](https://github.com/Guribo/SUVA/wiki/Start-Menu)
   - [Main Menu](https://github.com/Guribo/SUVA/wiki/Main-Menu)
     - [Avatar Menu](https://github.com/Guribo/SUVA/wiki/Avatar-Menu)
@@ -10,3 +12,5 @@
     - [Networking Menu](https://github.com/Guribo/SUVA/wiki/Networking-Menu)
     - [Performance Menu](https://github.com/Guribo/SUVA/wiki/Performance-Menu)
     - [About Menu](https://github.com/Guribo/SUVA/wiki/About-Menu)
+- [Links](https://github.com/Guribo/SUVA/wiki/Links)
+
