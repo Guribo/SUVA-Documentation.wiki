@@ -1,12 +1,12 @@
-# Refresh Trackerlist
+### Refresh Trackerlist
 
-# Head Tracker Selection
+### Head Tracker Selection
 
-# Left Arm Tracker Selection
+### Left Arm Tracker Selection
 
-# Right Arm Tracker Selection
+### Right Arm Tracker Selection
 
-# Tobii Movement Speed
+### Tobii Movement Speed
 
-# Tobii Rotation Speed
+### Tobii Rotation Speed
 
