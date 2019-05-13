@@ -28,6 +28,7 @@ Features:
   - easy positioning of SteamVR Tracking devices on the avatar inside the Application
   - Avatar profiles
   - Dynamic Bone script support
+  - uses Final-IK for avatar movement
   - FPS limiter
   - adjustable background color (Chroma keying/Transparency)
   - low CPU usage (depends mostly on the loaded avatar)
