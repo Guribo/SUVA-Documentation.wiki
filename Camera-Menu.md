@@ -11,4 +11,4 @@ Used for alpha transparency in OBS or for chroma keying.
 ### Position
 Offset of the camera to the head.
 ### Rotation
-Rotation relative to the world.
+Rotation of the camera relative to the world.
