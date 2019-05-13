@@ -1,5 +1,6 @@
 # Table of contents
 - [About](https://github.com/Guribo/SUVA/wiki/About)
+- [Installation](https://github.com/Guribo/SUVA/wiki/Installation)
 - [Avatar Creation](https://github.com/Guribo/SUVA/wiki/Avatar-Creation)
 - [Start Menu](https://github.com/Guribo/SUVA/wiki/Start-Menu)
   - [Main Menu](https://github.com/Guribo/SUVA/wiki/Main-Menu)
