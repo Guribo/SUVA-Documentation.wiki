@@ -5,7 +5,7 @@ A Unity Application for Streamers that can be used as an Overlay in streaming ap
 It is designed for streamers, especially for those being active in the VRChat community as it is designed to be compatible with most VRChat avatars and avatars can be exported for SUVA with little effort from within Unity.
 
 # What is required?
-Either SteamVR compatible hardware to track at least the avatars head or a so called Tobii Eye Tracker. Ideally you want to have both.
+Either SteamVR compatible hardware to track at least the avatar's head or a so called Tobii Eye Tracker. Ideally you want to have both.
 
 # Where can I get it?
 - [itch.io](https://guribo.itch.io/suva)
