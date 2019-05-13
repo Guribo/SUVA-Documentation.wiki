@@ -1,1 +1,2 @@
-[Using HTC Vive Trackers without Headset](https://vvvv.org/blog/using-htc-vive-trackers-without-headset)
+- [Youtube Tutorial Playlist](https://www.youtube.com/playlist?list=PLv7aei_8F0ygkluCr964BX8FbSXsFbAUL)
+- [Using HTC Vive Trackers without Headset](https://vvvv.org/blog/using-htc-vive-trackers-without-headset)
