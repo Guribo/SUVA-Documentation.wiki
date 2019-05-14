@@ -31,7 +31,7 @@ Features:
   - uses Final-IK for avatar movement
   - FPS limiter
   - adjustable background color (Chroma keying/Transparency)
-  - low CPU usage (depends mostly on the loaded avatar)
+  - low CPU usage (depends mostly on the loaded avatar, whether LipSync is enabled or not and whether the Tobii Eyetracking service is running)
   - Supports 2-PC streaming (Gaming PC sends Eyetracking Data to Streaming PC, Avatar gets tracked on Streaming PC)
   - Avatars can be created easily using [Unity 2017.4.15f1](https://unity3d.com/get-unity/download/archive)  
   - easy export from Unity and import to *SUVA* of Avatars (Assetbundles)
