@@ -12,6 +12,13 @@ Opening and closing of the Menu can be achieved using the `Escape` key on the ke
 
 ***
 
+# Mouse Cursor Options
+### Cursor Behaviour
+`Left Alt + C` cycles the Cursor between cofined to window, unconstrainded and locked to center.
+
+### Cursor Visibility
+`Left Alt + V` toggles the Cursor's visibility.
+
 # Camera Controls
 
 ### Rotation:   
