@@ -1,5 +1,11 @@
 # Changes
 
+## SUVA 1.5.4
+-    added laughter viseme support
+-    added support for avatars with no eye bones
+-    added support for empty visemes
+-    updated Unity package for avatar creation (IMPORTANT: avatars need to be reexported for SUVA to be fully functional!!!)
+
 ## SUVA 1.5.3
 -	added links and changelog
 -	added button for opening location of Unity Package
