@@ -8,4 +8,4 @@ Time in seconds after closing the eyes for SUVA to make the avatar blink. Too sm
 Clamps the eye movement range. Bigger values block movement earlier.
 
 ### Virtual Monitor Distance
-Distance to the virtual monitor the avatar is made to look at. Determines how sensitive the avatars eyes are to changes of the focuspoint.
+Distance to the virtual monitor the avatar is made to look at. Determines how sensitive the avatars eyes are to changes of the focuspoint. Smaller values result in a wider movement range of the eyes.
