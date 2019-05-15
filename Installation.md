@@ -2,7 +2,7 @@
 ### Updating
 1. Uninstall the previous version.
 2. Install the new version following the **Installation** guide
-3. If required reimport the Unity package and export your avatars for SUVA again (See [Avatar Creation](https://github.com/Guribo/SUVA/wiki/Avatar-Creation))
+3. If required reimport the Unity package and export your avatars for SUVA again ([Avatar Creation](https://github.com/Guribo/SUVA/wiki/Avatar-Creation))
 
 ### Installation
 1. Run the setup file
