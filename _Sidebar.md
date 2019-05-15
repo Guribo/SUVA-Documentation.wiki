@@ -15,5 +15,6 @@
     - [Performance Menu](https://github.com/Guribo/SUVA/wiki/Performance-Menu)
     - [About Menu](https://github.com/Guribo/SUVA/wiki/About-Menu)
 - [Changelog](https://github.com/Guribo/SUVA/wiki/Changelog)
+- [FAQ](https://github.com/Guribo/SUVA/wiki/FAQ)
 - [Links](https://github.com/Guribo/SUVA/wiki/Links)
 
