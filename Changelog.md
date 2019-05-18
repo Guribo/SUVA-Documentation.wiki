@@ -1,5 +1,19 @@
 # Changes
 
+### SUVA 1.5.5
+-	added workaround for mic/audio synchronisation issues
+-	added more audio related options
+	-	Voice Gain
+	-	Microphone Buffering
+	-	Mic/Lip Resync Interval
+	-	DSP Buffer Size
+- 	improved default audio/lipsync latency
+- 	improved error handling for avatars/visemes
+-	fixed avatars using the same shapekey for multiple visemes having no facial movement
+-	updated Unity package for avatar creation (no reexport of avatars required, except if avatar was having viseme issues)
+-	added automatic uninstallation of previous versions to the Setup file
+
+
 ## SUVA 1.5.4
 -    added laughter viseme support
 -    added support for avatars with no eye bones
