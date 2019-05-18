@@ -16,5 +16,8 @@ Lower values reduce the delay between spoken word and hearable playback and lip 
 ### Mic/Lip Resync Interval
 How often the application will synchronize the microphone input with the playback and processing. Every time it occurs a slight jump is audible in the voice playback. Higher values should be preferred because of that.
 
+### DSP Buffer Size
+The internal Buffersize for Audio processing used by Unity. Default 0, Low Latency 256, Good Latency 512, Good Performance 1024. Higher values usually produce more audio delay but audio is less likely subject to breaking up.
+
 ### Show LipSync Output
 Toggles the debug Output on or off.
