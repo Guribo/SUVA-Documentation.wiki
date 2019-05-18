@@ -4,7 +4,7 @@
 1. Run the Setup file and older versions will be unistalled automatically
 2. If required (see [Changelog](https://github.com/Guribo/SUVA/wiki/Changelog)) reimport the Unity package and export your avatars for SUVA again ([Avatar Creation](https://github.com/Guribo/SUVA/wiki/Avatar-Creation))
 
-## When upadting to an older version:
+## When updating to an older version:
 1. Uninstall the previous version.
 2. Install the new version following the **Installation** guide
 3. If required (see [Changelog](https://github.com/Guribo/SUVA/wiki/Changelog)) reimport the Unity package and export your avatars for SUVA again ([Avatar Creation](https://github.com/Guribo/SUVA/wiki/Avatar-Creation))
