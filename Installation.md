@@ -1,8 +1,13 @@
 [Youtube Tutorial](https://www.youtube.com/watch?v=W4fdaROlnVo&feature=youtu.be)
 ### Updating
+## Since 1.5.5:
+1. Run the Setup file and older versions will be unistalled automatically
+2. If required (see [Changelog](https://github.com/Guribo/SUVA/wiki/Changelog)) reimport the Unity package and export your avatars for SUVA again ([Avatar Creation](https://github.com/Guribo/SUVA/wiki/Avatar-Creation))
+
+## When upadting to an older version:
 1. Uninstall the previous version.
 2. Install the new version following the **Installation** guide
-3. If required reimport the Unity package and export your avatars for SUVA again ([Avatar Creation](https://github.com/Guribo/SUVA/wiki/Avatar-Creation))
+3. If required (see [Changelog](https://github.com/Guribo/SUVA/wiki/Changelog)) reimport the Unity package and export your avatars for SUVA again ([Avatar Creation](https://github.com/Guribo/SUVA/wiki/Avatar-Creation))
 
 ### Installation
 1. Run the setup file
