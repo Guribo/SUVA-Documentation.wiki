@@ -13,7 +13,7 @@ Either SteamVR compatible hardware to track at least the avatar's head or a so c
 - (Steam eventually)
 
 # How do I get started?
-1. Please watch the [Youtube Tutorials](https://www.youtube.com/playlist?list=PLv7aei_8F0ygkluCr964BX8FbSXsFbAUL)
+1. Please watch the [Youtube Tutorials](https://www.youtube.com/playlist?list=PLv7aei_8F0ygkluCr964BX8FbSXsFbAUL)(!!!)
 2. Check out this Wiki if something is unclear
 3. Feel free to join the official [Discord](https://discord.gg/bb38zVN) server
 
