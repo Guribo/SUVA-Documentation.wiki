@@ -1,6 +1,5 @@
 - [Discord](https://discord.gg/bb38zVN)
-- [booth.pm](https://guribosoftware.booth.pm/items/1313475)
-- [itch.io](https://guribo.itch.io/suva)
+- [itch.io](https://guribo.itch.io/suva) or [booth.pm](https://guribosoftware.booth.pm/items/1313475)
 - [Twitter](https://twitter.com/GuriboVR)
 - [Youtube Tutorial Playlist](https://www.youtube.com/playlist?list=PLv7aei_8F0ygkluCr964BX8FbSXsFbAUL)
 - [Using HTC Vive Trackers without Headset](https://vvvv.org/blog/using-htc-vive-trackers-without-headset)
