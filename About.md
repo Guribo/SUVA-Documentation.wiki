@@ -2,7 +2,7 @@
 A Unity Application for Streamers that can be used as an Overlay in streaming applications like OBS to show yourself to your viewers in your virtual avatar.
 
 # Who is it for?
-It is designed for streamers, especially for those being active in the VRChat community as it is designed to be compatible with most VRChat avatars and avatars can be exported for SUVA with little effort from within Unity.
+It is designed for streamers, especially for those being active in the VRChat community as it is designed to be compatible with most VRChat avatars and avatars can be exported for SUVA with little effort from within Unity. Most humanoid avatars should be compatible.
 
 # What is required?
 Either SteamVR compatible hardware to track at least the avatar's head or a so called Tobii Eye Tracker. Ideally you want to have both.
@@ -11,6 +11,11 @@ Either SteamVR compatible hardware to track at least the avatar's head or a so c
 - [itch.io](https://guribo.itch.io/suva)
 - [booth.pm](https://guribosoftware.booth.pm/items/1313475)
 - (Steam eventually)
+
+# How do I get started?
+1. Please watch the [Youtube Tutorials](https://www.youtube.com/playlist?list=PLv7aei_8F0ygkluCr964BX8FbSXsFbAUL)
+2. Check out this Wiki if something is unclear
+3. Feel free to join the official [Discord](https://discord.gg/bb38zVN) server
 
 # StreamUrVirtualAvatar
 
