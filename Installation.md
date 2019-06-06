@@ -1,3 +1,4 @@
+# Video Guide
 [Youtube Tutorial](https://www.youtube.com/watch?v=W4fdaROlnVo&feature=youtu.be)
 # Updating
 ## Since 1.5.5:
