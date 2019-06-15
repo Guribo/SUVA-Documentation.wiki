@@ -6,5 +6,8 @@ To update please follow these instructions: [Click me](https://github.com/Guribo
 ### Why does SUVA not show up in OBS when using Game Capture?
 In some cases OBS needs administrator privileges to detect the selected application.
 
-### Can I use my HMD when I use the modiefied SteamVR settings for No-HMD?
+### Can I use my HMD when I use the modified SteamVR settings for No-HMD?
 Yes! Usually there is no difference in behaviour of SteamVR when the HMD is plugged in. Just make sure to close SteamVR before plugging the HMD in or unplugging it to switch between No-HMD or with HMD.
+
+### Can I use my webcam to control the avatar?
+Not yet. This feature will be added in the future.
