@@ -2,7 +2,7 @@ You can find the original tutorial here: [Using HTC Vive Trackers without Headse
 
 -------------------------------
 
-Credit for the following instructions goes to [Kamizohou](https://twitter.com/Kamizhou_UK).
+Credit for the following instructions goes to [Kamizhou](https://twitter.com/Kamizhou_UK).
 They aim to solve some issues with SUVA and the recent SteamVR updates.
 
 ### 1. Navigate to the following file and edit it with for example Notepad++:
