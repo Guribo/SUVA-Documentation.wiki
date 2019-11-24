@@ -14,7 +14,7 @@ Without a VR-Headset it will say something like `Welcome Please plug in your VR 
 ````Json
 "steamvr" : {
 ````
-6a. If it doesn't exist you can copy and paste the following into that file:
+6a. If it doesn't exist you can copy and insert the following into that file:
 ````Json
   "LastKnown" : {
       "HMDModel" : "Null Model Number"
@@ -28,7 +28,7 @@ Without a VR-Headset it will say something like `Welcome Please plug in your VR 
    }
 ````
 
-Depending of where you paste it should look similar to one of the following three examples:
+Depending of where you insert it, it should look similar to one of the following three examples:
 
 6.1 Somewhere in the middle of the file
 ````Json
