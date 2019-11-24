@@ -1,7 +1,7 @@
 # Table of contents
 - [About](https://github.com/Guribo/SUVA/wiki/About)
 - [Installation](https://github.com/Guribo/SUVA/wiki/Installation)
-- [Enabling SteamVR Null-Driver (Optional)](https://github.com/Guribo/SUVA/wiki/Enabling-SteamVR-Null-Driver)
+- [Enabling SteamVR Null-Driver (Optional)](https://github.com/Guribo/SUVA/wiki/Instruction-for-usage-of-SUVA-with-Trackers-but-without-a-VR-Headset)
 - [Avatar Creation](https://github.com/Guribo/SUVA/wiki/Avatar-Creation)
 - [Setup & Calibration](https://github.com/Guribo/SUVA/wiki/Setup-Calibration)
 - [Start Menu](https://github.com/Guribo/SUVA/wiki/Start-Menu)
