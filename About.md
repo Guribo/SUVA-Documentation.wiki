@@ -57,7 +57,7 @@ These will be /are being implemented in no specific order.
 * Decoupled eye-tracking from camera using virtual monitors with auto-switching between different eye-tracking methods
 * Full-body-tracking
 
-## 
+## Planned
 * Webcam-head-/face-/eye-tracking
 * Custom world support
 * Customizable hotkeys
