@@ -23,7 +23,7 @@ Features:
   - controlling a virtual Avatar
     - Tracking of Head and Arms using SteamVR (SteamVR installation requiered for any kind of tracking)
     - does not render to the VR-Headset
-    - can be run with just Trackers/Controllers (optional, without HMD, see [Tutorial Article](https://vvvv.org/blog/using-htc-vive-trackers-without-headset))
+    - can be run with just Trackers/Controllers (optional, without HMD, see [Instruction-for-usage-of-SUVA-with-Trackers-but-without-a-VR-Headset](https://github.com/Guribo/SUVA/wiki/Instruction-for-usage-of-SUVA-with-Trackers-but-without-a-VR-Headset))
     - Tobii Head Tracking (optional)
     - Tobii Eye Tracking (optional but recommended)
     - Fake Eye Movement 
