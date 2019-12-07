@@ -17,7 +17,7 @@ Either SteamVR compatible hardware to track at least the avatar's head or a so c
 2. Check out this Wiki if something is unclear
 3. Feel free to join the official [Discord](https://discord.gg/bb38zVN) server
 
-# StreamUrVirtualAvatar
+# Features of StreamUrVirtualAvatar
 
 Features:
   - controlling a virtual Avatar
@@ -43,3 +43,21 @@ Features:
   - created with [VRChat](https://vrchat.com/) players in mind
 
 To see updates and *wip* features you can also follow me on [Twitter](https://twitter.com/GuriboVR).
+
+# Plans for the future?
+
+This is a short list of (bigger) features that are going to be added in the future.
+These will be /are being implemented in no specific order.
+
+## Finished (in testing, pending release)
+* Update to 2018.4.13f1 to stay compatible with VRChat Unity projects 
+* Virtual camera-device in Windows
+
+## Work in progress
+* Decoupled eye-tracking from camera using virtual monitors with auto-switching between different eye-tracking methods
+* Full-body-tracking
+
+## 
+* Webcam-head-/face-/eye-tracking
+* Custom world support
+* Customizable hotkeys
