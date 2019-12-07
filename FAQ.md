@@ -14,7 +14,12 @@ Not yet. This feature will be added in the future.
 
 ### My Trackers keep turning off after a while
 
-This is due to an recent SteamVR update that turns trackers off after 300 seconds of the HMD idling.
+This is due to an recent SteamVR update that turns trackers off after 5 minutes of the Head Mounted Display idling.
+
+**Update!** If you are able to use the SteamVR VR menu you can go into the options there and you will find an option in 'energy management' to select a time after which controllers should turn off.
+
+Otherwise follow the following instructions.
+
 A way around this 'feature' is to edit the file `"C:\Program Files (x86)\Steam\config\steamvr.vrsettings"` (MAKE A BACKUP FIRST!!!).
 Insert the following lines or add the entry `"turnOffControllersTimeout": 0.0` to the `"power": {...}` content.
 ````
