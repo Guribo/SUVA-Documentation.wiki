@@ -54,6 +54,8 @@ or
 - edit the saved avatar profiles in a text editor (while SUVA is not running)
 - search for `SelectedMicrophone` and replace the microphone names for every occurrence
 
+(avatar profiles filepath: `C:\Users\<UserNameHere>\AppData\LocalLow\GuSo\StreamUrVirtualAvatar\Json\AvatarSettings\AvatarProfiles.json`)
+
 #### ModificationExample:
     Before modification:
 ````
@@ -72,7 +74,7 @@ or
 },
 ````
 
-Now repeat the [instructions](https://github.com/Guribo/SUVA/wiki/FAQ/61-using-a-specific-microphone-example-procedure) again and the microphone should work as intended.
+Now repeat the [instructions](https://github.com/Guribo/SUVA/wiki/FAQ#61-using-a-specific-microphone-example-procedure) again and the microphone should work as intended.
 
  
 
