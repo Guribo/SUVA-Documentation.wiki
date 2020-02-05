@@ -54,7 +54,7 @@ or
 - edit the saved avatar profiles in a text editor (while SUVA is not running)
 - search for `SelectedMicrophone` and replace the microphone names for every occurrence
 
-(avatar profiles filepath: `C:\Users\<UserNameHere>\AppData\LocalLow\GuSo\StreamUrVirtualAvatar\Json\AvatarSettings\AvatarProfiles.json`)
+_(avatar profiles filepath: `C:\Users\<UserNameHere>\AppData\LocalLow\GuSo\StreamUrVirtualAvatar\Json\AvatarSettings\AvatarProfiles.json`)_
 
 #### ModificationExample:
     Before modification:
