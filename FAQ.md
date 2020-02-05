@@ -57,7 +57,8 @@ or
 _(avatar profiles filepath: `C:\Users\<UserNameHere>\AppData\LocalLow\GuSo\StreamUrVirtualAvatar\Json\AvatarSettings\AvatarProfiles.json`)_
 
 #### ModificationExample:
-    Before modification:
+
+Before modification:
 ````
 {
  "$type": "SUVA_SDK.Scripts.Saving.DTOs.SavableStringDto, Saving",
