@@ -58,7 +58,7 @@ _(avatar profiles filepath: `C:\Users\<UserNameHere>\AppData\LocalLow\GuSo\Strea
 
 #### ModificationExample:
 
-Before modification:
+* Before modification:
 ````
 {
  "$type": "SUVA_SDK.Scripts.Saving.DTOs.SavableStringDto, Saving",
@@ -66,7 +66,7 @@ Before modification:
  "Identifier": "SelectedMicrophone"
 },
 ````
-   * After modification:
+* After modification:
 ````
 {
  "$type": "SUVA_SDK.Scripts.Saving.DTOs.SavableStringDto, Saving",
