@@ -123,7 +123,7 @@ Make sure that entries within brackets are always separated by a `,`! (Otherwise
 }
 ````
 
-10. Without a HMD plugged in you can now start SteamVR
+10. Without a HMD plugged in you can now start SteamVR, for the base stations to start you may have to unplug them from the wall and plug them back in to turn on
 11. You may have to perform the room setup once, choose standing setup and just click on the continue buttons.
 It will keep asking to perform room setup but it can be ignored!
 12. Now Trackers can be turned on (and paired) and should track without problems
