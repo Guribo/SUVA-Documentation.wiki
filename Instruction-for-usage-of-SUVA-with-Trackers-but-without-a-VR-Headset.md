@@ -101,6 +101,7 @@ Make sure that entries within brackets are always separated by a `,`! (Otherwise
 7. Save the modified file.
 8. Navigate to the following file and edit it with for example Notepad++:
 `C:\Program Files (x86)\Steam\steamapps\common\SteamVR\drivers\null\resources\settings\default.vrsettings`
+**If you moved your Steam library to a different drive you will have do locate the SteamVR directory there!**
 
 9. Replace the file content with the following and save it:
 ````Json
