@@ -2,6 +2,12 @@ You can find the original tutorial here: [Using HTC Vive Trackers without Headse
 
 -------------------------------
 
+### DISCLAIMER:
+PLEASE DON'T USE THIS METHOD IF YOU HAVE A VR HEADSET!
+IT WILL WORK BUT IN MOST CASES PEOPLE RUN INTO UNNESSECARY PROBLEMS.
+PLEASE JUST LEAVE THE HEADSET PLUGGED IN.
+
+THANK YOU.
 
 ### Instruction for usage of SUVA with Trackers but without a VR Headset
 # Updated and validated Instructions (2019/11/24 SteamVR 1.8.21)
