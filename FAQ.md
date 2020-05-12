@@ -14,20 +14,9 @@ Not yet. This feature will be added in the future.
 
 ## 5. My Trackers keep turning off after a while
 
-This is due to an recent SteamVR update that turns trackers off after 5 minutes of the Head Mounted Display idling.
-
-**Update!** If you are able to use the SteamVR VR menu you can go into the options there and you will find an option in 'energy management' to select a time after which controllers should turn off.
-
-Otherwise follow the following instructions.
-
-A way around this 'feature' is to edit the file `"C:\Program Files (x86)\Steam\config\steamvr.vrsettings"` (MAKE A BACKUP FIRST!!!).
-Insert the following lines or add the entry `"turnOffControllersTimeout": 0.0` to the `"power": {...}` content.
-````
-   "power": {        
-        "turnOffControllersTimeout": 0.0        
-   },
-````
-Save the file and restart SteamVR for the changes to have an effect.
+![My Trackers keep turning off after a while 01](https://github.com/Guribo/SUVA/blob/master/res/FAQ/My%20Trackers%20keep%20turning%20off%20after%20a%20while/01.png)
+![My Trackers keep turning off after a while 02](https://github.com/Guribo/SUVA/blob/master/res/FAQ/My%20Trackers%20keep%20turning%20off%20after%20a%20while/02.png)
+![My Trackers keep turning off after a while 03](https://github.com/Guribo/SUVA/blob/master/res/FAQ/My%20Trackers%20keep%20turning%20off%20after%20a%20while/03.png)
 
 ## 6. Why is my microphone not working in SUVA?
 
