@@ -1,5 +1,10 @@
 # Changes
 
+### SUVA 1.5.6
+-	updated to Unity 2018.4.20f1
+-	enabled microphone selection (Bug in Unity 2017 is gone now)
+-	removed network features (some networking features got removed in Unity 2018)
+
 ### SUVA 1.5.5
 -	added workaround for mic/audio synchronisation issues
 -	added more audio related options
