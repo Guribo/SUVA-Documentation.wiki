@@ -38,7 +38,7 @@ Features:
   - adjustable background color (Chroma keying/Transparency)
   - low CPU usage (depends mostly on the loaded avatar, whether LipSync is enabled or not and whether the Tobii Eyetracking service is running)
   - Supports 2-PC streaming (Gaming PC sends Eyetracking Data to Streaming PC, Avatar gets tracked on Streaming PC)
-  - Avatars can be created easily using [Unity 2017.4.15f1](https://unity3d.com/get-unity/download/archive)  
+  - Avatars can be created easily using [Unity 2018.4.20f1](https://unity3d.com/get-unity/download/archive)  
   - easy export from Unity and import to *SUVA* of Avatars (Assetbundles)
   - created with [VRChat](https://vrchat.com/) players in mind
 
@@ -50,14 +50,14 @@ This is a short list of (bigger) features that are going to be added in the futu
 These will be /are being implemented in no specific order.
 
 ## Finished (in testing, pending release)
-* Update to 2018.4.13f1 to stay compatible with VRChat Unity projects 
 * Virtual camera-device in Windows
 
 ## Work in progress
 * Decoupled eye-tracking from camera using virtual monitors with auto-switching between different eye-tracking methods
 * Full-body-tracking
+* Custom world support
+* Avatar loading (without a Unity setup step)
 
 ## Planned
 * Webcam-head-/face-/eye-tracking
-* Custom world support
 * Customizable hotkeys
