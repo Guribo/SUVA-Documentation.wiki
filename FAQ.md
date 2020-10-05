@@ -20,6 +20,8 @@ Not yet. This feature will be added in the future.
 
 ## 6. Why is my microphone not working in SUVA?
 
+> This issue can occur when using a version of SUVA that is older then 1.5.6. Versions 1.5.6 and up use Unity 2018 and should no longer be affected.
+
 Using the right microphone in the current SUVA version is depending on the setup of SteamVR and Windows.
 Selecting the device in SUVA is disabled due to a bug in Unity version 2017.4.15f1.
 Future versions will be allow you to easily switch devices.
@@ -65,6 +67,18 @@ _(avatar profiles filepath: `C:\Users\<UserNameHere>\AppData\LocalLow\GuSo\Strea
 ````
 
 Now repeat the [instructions](https://github.com/Guribo/SUVA/wiki/FAQ#61-using-a-specific-microphone-example-procedure) again and the microphone should work as intended.
+
+## 7. Tobii eye/head tracking is not working
+**SUVA must be started and run on the same monitor the Tobii tracker is attached to.**
+- Ideally the window is centered on the screen
+- When using non-fullscreen window sizes the [virtual monitor distance](https://github.com/Guribo/SUVA/wiki/Eye-Tracking-Menu#virtual-monitor-distance) may be increased to reduce the eye movements
+- SUVA can run in the background and can also be minimzed (should have no influence on tracking)
+- In case it is still not working:
+  1. select the default avatar
+  2. press Save
+  3. restart SUVA
+  4. In case the tracking works now on the default avatar please check the avatar eye bone setup (import settings in Unity) and the *Blinking* blendshape name on the avatar descriptor
+
 
  
 
