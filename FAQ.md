@@ -4,7 +4,7 @@ For now you can check for a new Update by navigating in SUVA to the **About/Help
 To update please follow these instructions: [Click me](https://github.com/Guribo/SUVA/wiki/Installation#updating)
 
 ## 2. Why does SUVA not show up in OBS when using Game Capture?
-In some cases OBS needs administrator privileges to detect the selected application.
+When SUVA is started as administrator (recommended) then OBS needs administrator privileges as well to be able to detect it.
 
 ## 3. Can I use my HMD when I use the modified SteamVR settings for No-HMD?
 Yes! Usually there is no difference in behaviour of SteamVR when the HMD is plugged in. Just make sure to close SteamVR before plugging the HMD in or unplugging it to switch between No-HMD or with HMD.
