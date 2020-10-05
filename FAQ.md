@@ -7,6 +7,8 @@ To update please follow these instructions: [Click me](https://github.com/Guribo
 When SUVA is started as administrator (recommended) then OBS needs administrator privileges as well to be able to detect it.
 
 ## 3. Can I use my HMD when I use the modified SteamVR settings for No-HMD?
+> Using the no-HMD setup is not recommended unless you absolutely have to.
+
 Yes! Usually there is no difference in behaviour of SteamVR when the HMD is plugged in. Just make sure to close SteamVR before plugging the HMD in or unplugging it to switch between No-HMD or with HMD.
 
 ## 4. Can I use my webcam to control the avatar?
