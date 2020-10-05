@@ -72,6 +72,7 @@ Now repeat the [instructions](https://github.com/Guribo/SUVA/wiki/FAQ#61-using-a
 
 ## 7. Tobii eye/head tracking is not working
 **SUVA must be started and run on the same monitor the Tobii tracker is attached to.**
+- The monitor can be selected in the start-up window, also make sure that you drag the start-up window on the monitor with the Tobii tracker before pressing *Play!*.
 - Ideally the window is centered on the screen
 - When using non-fullscreen window sizes the [virtual monitor distance](https://github.com/Guribo/SUVA/wiki/Eye-Tracking-Menu#virtual-monitor-distance) may be increased to reduce the eye movements
 - SUVA can run in the background and can also be minimzed (should have no influence on tracking)
