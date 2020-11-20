@@ -13,7 +13,7 @@ THANK YOU.
 the documentation.*
 
 ### Instruction for usage of SUVA with Trackers but without a VR Headset
-# Updated and validated Instructions (2019/11/24 SteamVR 1.8.21)
+# Updated and validated Instructions (2020/11/20 SteamVR 1.15.10)
 1. Start SteamVR and wait for it to be completely loaded. (this is to generate the Settings-file that needs to be edited)
 Without a VR-Headset it will say something like `Welcome Please plug in your VR headset`
 2. Close SteamVR (make sure it is no longer running any components e.g. Taskmanager)
@@ -132,11 +132,14 @@ Make sure that entries within brackets are always separated by a `,`! (Otherwise
 }
 ````
 
-10. Without a HMD plugged in you can now start SteamVR, for the base stations to start you may have to unplug them from the wall and plug them back in to turn on
-11. You may have to perform the room setup once, choose standing setup and just click on the continue buttons.
-It will keep asking to perform room setup but it can be ignored!
-12. Now Trackers can be turned on (and paired) and should track without problems
-13. A Headset notice might pop up, saying the headset is running as a monitor: it can be ignored.
+10. Without a HMD plugged in you can now start SteamVR, for the base stations to start you may have to unplug them from the wall and plug them back in to turn on (A Headset notice might pop up, saying the headset is running as a monitor: it can be ignored).
+11. Make sure the Tracker dongles are plugged into the PC.
+12. Got to SteamVR->Menu->Devices->Pair Controller
+13. Select HTC Vive Tracker and pair the trackers.
+14. Press Done and the base stations and the trackers should appear on the SteamVR window.
+
+15. You may have to perform the room setup once, choose standing setup and just click on the continue buttons (It might keep asking to perform room setup afterwards but it can be ignored).
+
 
 ### Old Documentation
 Credit for the following instructions goes to [Kamizhou](https://twitter.com/Kamizhou_UK).
