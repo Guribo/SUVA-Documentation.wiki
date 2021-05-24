@@ -1,5 +1,20 @@
 # Changes
 
+### SUVA 2.0.0 (in development)
+-	(⌐■_■)
+
+### SUVA 1.5.8 (motst recent version)
+-   fixed issues with Tobii Tracker 5
+-   replaced framerate limiter for better performance
+-   added autofilling of visemes to the avatar descriptor
+
+### SUVA 1.5.7
+-	improved avatar loading reliability by no longer relying on avatar names
+-	display error messages on loading failure
+-	fixed microphone selection not working on systems with only one recording device
+-	added option to select no microphone
+-	changed that the cursor is no longer locked to the window by default (can still be cycled with 'alt+c')
+
 ### SUVA 1.5.6
 -	updated to Unity 2018.4.20f1
 -	enabled microphone selection (Bug in Unity 2017 is gone now)
