@@ -3,7 +3,15 @@
 ### SUVA 2.0.0 (in development)
 -	(⌐■_■)
 
-### SUVA 1.5.8 (motst recent version)
+### SUVA 1.5.9 (September 10, 2021)
+-	updated to Unity 2019
+-	tweaked avatar loading/saving
+-	added quality selection menu to performance menu
+-	tweaked quality presets
+	-	re-introduced 8x AA in Ultra preset
+	-	disabled VSync in all presets
+
+### SUVA 1.5.8
 -   fixed issues with Tobii Tracker 5
 -   replaced framerate limiter for better performance
 -   added autofilling of visemes to the avatar descriptor
