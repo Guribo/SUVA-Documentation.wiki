@@ -1,7 +1,8 @@
 # Changes
 
-### SUVA 2.0.0 (in development)
--	(⌐■_■)
+### SUVA 2.0.0
+
+​Unless I lose my job or win in a lottery there will be no further development towards release 2.0. By the time it would be ready for release it would be hopelessly outdated and everything would have been a waste of precious lifetime.
 
 ### SUVA 1.5.9 (September 10, 2021)
 -	updated to Unity 2019
