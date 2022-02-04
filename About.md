@@ -45,18 +45,4 @@ To see updates and *wip* features you can also follow me on [Twitter](https://tw
 
 # Plans for the future?
 
-This is a short list of (bigger) features that are going to be added in the future.
-These will be /are being implemented in no specific order.
-
-## Finished (in testing, pending release)
-* Virtual camera-device in Windows
-
-## Work in progress
-* Decoupled eye-tracking from camera using virtual monitors with auto-switching between different eye-tracking methods
-* Full-body-tracking
-* Custom world support
-* Avatar loading (without a Unity setup step)
-
-## Planned
-* Webcam-head-/face-/eye-tracking
-* Customizable hotkeys
+​Unless I lose my job or win in a lottery there will be no further development towards release 2.0. By the time it would be ready for release it would be hopelessly outdated and everything would have been a waste of precious lifetime.
